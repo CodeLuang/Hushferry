@@ -1,1 +1,5 @@
+.env
 /config/service-account.json
+/log/last_backup.txt
+__pycache__/
+*.pyc
